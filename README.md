@@ -1,0 +1,2 @@
+# TinyLooters
+TinyLooters privacy policy
